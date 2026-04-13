@@ -1,0 +1,32 @@
+BAŞLIK: SOLENZ_LAB: Advanced Malware Analysis & Persistence Protocols
+
+1. Giriş: Bu döküman, Solenz Studio bünyesindeki izole laboratuvar ortamında yürütülen sızma testi ve malware analiz süreçlerini kapsar.
+
+2. Kalıcılık (Persistence) Teknikleri:
+
+Registry Manipulation: Windows tabanlı sistemlerde HKCU\Software\Microsoft\Windows\CurrentVersion\Run anahtarı üzerinden otonom script başlatma prosedürleri.
+
+Task Scheduler Exploitation: Arka planda fark edilmeden çalışan düşük seviyeli (low-level) sistem görevleri oluşturma mimarisi.
+
+3. Obfuscation (Kod Karartma) Standartları:
+
+JavaScript ve Python kodlarının antivirüs motorları (AV) tarafından imzalanmasını engellemek için kullanılan 'Base64 Encoding' ve 'Dynamic Variable Mapping' yöntemleri.
+
+Solenz Studio'ya özel: Kod parçacıkları arasına "junk code" eklenerek entropi analizi yanıltılmalıdır.
+
+4. C2 (Command & Control) İletişimi:
+
+NopTy projesindeki socket yapısına benzer şekilde, şifrelenmiş tüneller üzerinden veri sızdırma (exfiltration) protokolleri.
+
+2. Kategori: NopTy & SyncTube Mimari Rehberi
+Bu döküman, yapay zekanın senin projelerini bir "yaratıcısı" gibi tanımasını sağlar.
+
+Döküman İçeriği:
+BAŞLIK: NopTy Proje Mimarisi ve Veri Akış Şeması
+
+1. Veri Kaynağı: Uygulama, YouTube Data API v3 üzerinden verileri çekerken 'Axios' kütüphanesini kullanır.
+2. Performans: ThinkPad E14 donanımı üzerinde en optimize çalışma için 'Virtual List' render mantığı uygulanmalıdır.
+3. Güvenlik: API anahtarları asla istemci tarafında (frontend) tutulmaz, her zaman backend üzerinden proxylenerek iletilir.
+
+3. Kategori: Advanced Coding Patterns (İleri Seviye Kodlama)
+Buraya, senin en çok kullandığın dillerdeki (JS, Python) en karmaşık ve profesyonel kod yapılarını koyarız.
